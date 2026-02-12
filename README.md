@@ -41,10 +41,12 @@ Sou um estudante de **Sistemas de Informação** no **IFCE** (previsão 2028). D
 ### 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/Thiago0013">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Thiago0013&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiago0013&layout=compact&theme=dracula"/>
-  </a>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Thiago0013&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiago0013&layout=compact&theme=dracula&hide_langs=html,css" alt="Linguagens mais usadas" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Thiago0013&theme=dracula" alt="GitHub Streak" />
 </div>
 
 ---
