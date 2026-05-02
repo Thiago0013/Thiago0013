@@ -1,27 +1,40 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Ian%20Thiago&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Backend%20Java%20Developer&descAlignY=55&descAlign=62" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Ian%20Thiago&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Systems%20%7C%20Networking%20%7C%20Cybersecurity&descAlignY=55&descAlign=62" width="100%"/>
 </div>
 
 <br>
 
 # Olá, eu sou Ian Thiago! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
 
-### `Backend Java Developer`
+### `Systems • Networking • Cybersecurity`
 
-Sou um estudante de **Sistemas de Informação** no **IFCE** (previsão 2028). Dedico meus estudos ao desenvolvimento web, com foco especial na construção de APIs robustas e escaláveis usando o ecossistema Java.
+Sou estudante de **Sistemas de Informação** no **IFCE** (previsão 2028).
 
-- 🌱 **Aprofundando em:** Spring Boot Avançado, Arquitetura de Software e React.
-- 💻 **Foco:** Desenvolvimento Web Fullstack (com ênfase no Backend).
-- 🐧 **Interesses:** Clean Code, Microservices e Open Source.
+Tenho interesse em **sistemas, redes de computadores e cibersegurança**, com experiência prática na construção de ferramentas e protocolos utilizando Python.
+
+Recentemente venho desenvolvendo projetos envolvendo:
+- comunicação via **TCP/IP**
+- criação de **protocolos próprios**
+- ferramentas de linha de comando (CLI)
+
+Também possuo base em desenvolvimento web com **Java (Spring Boot)**, **React** e **Next.js**.
+
+---
+
+### 🚀 Foco & Interesses
+
+- 🌱 **Aprofundando em:** Redes de Computadores e Cibersegurança  
+- 💻 **Foco:** Sistemas, protocolos e ferramentas CLI  
+- 🔐 **Interesses:** Pentest, Red Team e engenharia de sistemas  
 
 ---
 
 ### 🛠️ Tech Stack & Ferramentas
 
 <div align="left">
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/>
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Redes-%23007ACC.svg?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Redes"/>
+  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <br>
   <img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" alt="Spring"/>
   <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white" alt="Hibernate"/>
@@ -32,8 +45,8 @@ Sou um estudante de **Sistemas de Informação** no **IFCE** (previsão 2028). D
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <br>
   <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/next.js-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind"/>
 </div>
 
 ---
@@ -55,8 +68,9 @@ Sou um estudante de **Sistemas de Informação** no **IFCE** (previsão 2028). D
 
 | Projeto | Descrição | Tech |
 | :--- | :--- | :--- |
-| **🛒 E-commerce API** | Backend robusto com autenticação JWT e regras de negócio. | `Java` `Spring Boot` `MySQL` |
-| **📅 Contact Agenda** | API RESTful completa para gerenciamento de contatos. | `Java` `JPA` `Hibernate` |
+| **📡 TCP File Transfer CLI** | Sistema de transferência de arquivos via protocolo próprio TCP com CLI, header + size + ACK. | `Python` `Sockets` `Redes` |
+| **🛒 E-commerce API** | Backend com autenticação JWT e regras de negócio. | `Java` `Spring Boot` `MySQL` |
+| **📅 Contact Agenda** | API RESTful para gerenciamento de contatos. | `Java` `JPA` `Hibernate` |
 | **✅ To-Do List** | Gerenciador de tarefas com foco em produtividade. | `Spring Boot` `PostgreSQL` |
 
 <br>
@@ -68,5 +82,5 @@ Sou um estudante de **Sistemas de Informação** no **IFCE** (previsão 2028). D
 </div>
 
 <div align="center">
-  <i>"Qualquer um pode escrever código que um computador entenda. Bons programadores escrevem código que humanos entendam."</i>
+  <i>"Understanding how systems communicate is as important as writing code."</i>
 </div>
